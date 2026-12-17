@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ananya-gta/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/ananya-gta/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/ananya-gta/DSA/tree/master/0018-4sum) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ananya-gta/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -224,6 +225,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ananya-gta/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/ananya-gta/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/ananya-gta/DSA/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/ananya-gta/DSA/tree/master/0042-trapping-rain-water) |
@@ -266,6 +268,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ananya-gta/DSA/tree/master/0011-container-with-most-water) |
 | [0678-valid-parenthesis-string](https://github.com/ananya-gta/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/ananya-gta/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ananya-gta/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
