@@ -11,14 +11,12 @@ class Solution {
                 count++;
             }
 
-            chars[idx] = currCh;
-            idx++;
+            chars[idx++] = currCh;
 
             // store this count in-place in chars array
             if (count > 1)
                 for (char digit : String.valueOf(count).toCharArray()) {
-                    chars[idx] = digit;
-                    idx++;
+                    chars[idx++] = digit;
                 }
         }
 
