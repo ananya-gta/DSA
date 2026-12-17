@@ -1,17 +1,22 @@
 class Solution {
     public int firstMissingPositive(int[] nums) {
         int n = nums.length;
-        boolean[] mark = new boolean[n + 1]; // considering example 1 // 0 1 2 3 -> true, true, true, false
-        for (int num : nums) {
-            if (num > 0 && num <= n)
-                mark[num] = true;
-        }
+        for (int i = 0; i < n; i++) {
+            // Keep swapping until nums[i] is out of range or in its correct spot
+            while (nums[i] > 0 && nums[i] <= n && nums[nums[i] - 1] != nums[i]) {
+                int correctIdx = nums[i] - 1;
 
-        for (int i = 1; i < n + 1; i++) {
-            if (mark[i] != true) 
-                return i;
+                // Swap directly in the array
+                int temp = nums[i];
+                nums[i] = nums[correctIdx];
+                nums[correctIdx] = temp;
+            }
         }
-
+        for (int i = 0; i < n; i++) {
+            if (nums[i] != i + 1) {
+                return i + 1;
+            }
+        }
         return n + 1;
     }
 }
