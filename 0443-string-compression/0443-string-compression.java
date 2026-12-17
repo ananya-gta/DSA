@@ -4,26 +4,22 @@ class Solution {
         int idx = 0; // to store in-place
 
         while (i < n) {
-            int j = i;
+            int count = 0;
             char currCh = chars[i];
-            while ( j < n && chars[j] == currCh) {
-                j++;
+            while ( i < n && chars[i] == currCh) {
+                i++;
+                count++;
             }
 
             chars[idx] = currCh;
             idx++;
 
-            int count = j - i;
             // store this count in-place in chars array
             if (count > 1)
-                for (char ch : String.valueOf(count).toCharArray()) {
-                    chars[idx] = ch;
+                for (char digit : String.valueOf(count).toCharArray()) {
+                    chars[idx] = digit;
                     idx++;
                 }
-
-            // move to next new char
-            i = j;
-
         }
 
         return idx;
