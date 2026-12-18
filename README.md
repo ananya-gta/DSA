@@ -50,6 +50,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/ananya-gta/DSA/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/ananya-gta/DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/ananya-gta/DSA/tree/master/0053-maximum-subarray) |
 | [0300-longest-increasing-subsequence](https://github.com/ananya-gta/DSA/tree/master/0300-longest-increasing-subsequence) |
@@ -173,6 +174,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/ananya-gta/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/ananya-gta/DSA/tree/master/0006-zigzag-conversion) |
 | [0020-valid-parentheses](https://github.com/ananya-gta/DSA/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/ananya-gta/DSA/tree/master/0022-generate-parentheses) |
 | [0242-valid-anagram](https://github.com/ananya-gta/DSA/tree/master/0242-valid-anagram) |
 | [0443-string-compression](https://github.com/ananya-gta/DSA/tree/master/0443-string-compression) |
 | [0678-valid-parenthesis-string](https://github.com/ananya-gta/DSA/tree/master/0678-valid-parenthesis-string) |
@@ -258,6 +260,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ananya-gta/DSA/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/ananya-gta/DSA/tree/master/0022-generate-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/ananya-gta/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ananya-gta/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/ananya-gta/DSA/tree/master/1021-remove-outermost-parentheses) |
@@ -333,4 +336,8 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/ananya-gta/DSA/tree/master/0300-longest-increasing-subsequence) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/ananya-gta/DSA/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
