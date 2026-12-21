@@ -27,6 +27,7 @@
 | [0713-subarray-product-less-than-k](https://github.com/ananya-gta/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0877-stone-game](https://github.com/ananya-gta/DSA/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/ananya-gta/DSA/tree/master/1406-stone-game-iii) |
+| [1472-design-browser-history](https://github.com/ananya-gta/DSA/tree/master/1472-design-browser-history) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ananya-gta/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/ananya-gta/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ananya-gta/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -255,6 +256,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ananya-gta/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/ananya-gta/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/ananya-gta/DSA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1472-design-browser-history](https://github.com/ananya-gta/DSA/tree/master/1472-design-browser-history) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ananya-gta/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
@@ -316,14 +318,17 @@
 | ------- |
 | [0146-lru-cache](https://github.com/ananya-gta/DSA/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ananya-gta/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [1472-design-browser-history](https://github.com/ananya-gta/DSA/tree/master/1472-design-browser-history) |
 ## Design
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/ananya-gta/DSA/tree/master/0146-lru-cache) |
+| [1472-design-browser-history](https://github.com/ananya-gta/DSA/tree/master/1472-design-browser-history) |
 ## Doubly-Linked List
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/ananya-gta/DSA/tree/master/0146-lru-cache) |
+| [1472-design-browser-history](https://github.com/ananya-gta/DSA/tree/master/1472-design-browser-history) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -340,4 +345,8 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/ananya-gta/DSA/tree/master/0022-generate-parentheses) |
+## Data Stream
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/ananya-gta/DSA/tree/master/1472-design-browser-history) |
 <!---LeetCode Topics End-->
